@@ -1,11 +1,24 @@
-- 👋 Hi, I’m @iszamir
-- 👀 I’m interested in Android App development, Java backend development, System engineering.
-- 🌱 I’m currently learning Android app development, Java and Spring framework, and Platform engineering (Kubernetes, Ansible, Linux, Bash, Python, AWS).
-- 💞️ I live in Malaysia and actively looking for IT fresh graduate role.
-- 📫 I'm reachable at iszamir@gmail.com
-- ⚡ Fun fact: Your brain is constantly eating itself. 
+# Hi, I'm Iszamir
 
-<!---
-iszamir/iszamir is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a DevOps and systems administrator based in Malaysia. I work on cloud infrastructure, Kubernetes, CI/CD, monitoring, and keeping systems reliable.
+
+## What I work with
+
+- **Infrastructure:** Linux, Kubernetes, Helm, Docker, Terraform, Ansible, and cloud services
+- **Delivery and security:** GitLab CI/CD, SonarQube, and Trivy
+- **Monitoring:** Prometheus, Grafana, and log collection
+- **Automation:** Bash, Python, and Go
+
+## Open-source contributions
+
+I'm learning by contributing to tools I use. My current pull requests include:
+
+- [Helm: isolate test settings](https://github.com/helm/helm/pull/33088)
+- [Prometheus Operator: add a feature gate](https://github.com/prometheus-operator/prometheus-operator/pull/9106)
+- [Gitleaks: preserve allowlists in extended configurations](https://github.com/gitleaks/gitleaks/pull/2375)
+
+These pull requests are open and awaiting review.
+
+## Get in touch
+
+Email: [iszamir@gmail.com](mailto:iszamir@gmail.com)
