@@ -14,10 +14,11 @@ I'm a DevOps and systems administrator based in Malaysia. I work on cloud infras
 I'm learning by contributing to tools I use. My current pull requests include:
 
 - [Helm: isolate test settings](https://github.com/helm/helm/pull/33088)
-- [Prometheus Operator: add a feature gate](https://github.com/prometheus-operator/prometheus-operator/pull/9106)
 - [Gitleaks: preserve allowlists in extended configurations](https://github.com/gitleaks/gitleaks/pull/2375)
 
 These pull requests are open and awaiting review.
+
+I also worked on a [Prometheus Operator feature gate](https://github.com/prometheus-operator/prometheus-operator/pull/9106); the PR was closed while the feature proposal is under discussion.
 
 ## Get in touch
 
